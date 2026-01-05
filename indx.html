@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Surprise 💝</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- เพลง -->
+<audio id="bgMusic" src="2.mp3" loop></audio>
+
+<!-- หน้าล็อค -->
+<div id="lockScreen" class="lock">
+  <h2>🔒 ใส่รหัสเซอร์ไพรส์</h2>
+  <input type="password" id="password" placeholder="รหัสลับ">
+  <button onclick="checkPassword()">เปิดจดหมาย</button>
+  <p id="lockMsg"></p>
+</div>
+
+<!-- หน้าหลัก -->
+<div id="mainContent" class="hidden">
+  <div class="card">
+    <img src="1.jpg" class="friend-img">
+    <h1>ถึงเพื่อนคนพิเศษ 💖</h1>
+    <p>
+      ขอบคุณที่อยู่ด้วยกัน ซุๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆๆ 🎉
+    </p>
+    <button onclick="playMusic()">🎵 เปิดเพลง</button>
+  </div>
+
+  <!-- ลูกโป่ง -->
+  <div class="balloons">
+    <span>🎈</span><span>🎈</span><span>🎈</span><span>🎈</span>
+  </div>
+
+  <!-- เอฟเฟกต์ -->
+  <div id="effects"></div>
+  
+<script src="script.js"></script>
+</body>
+</html>

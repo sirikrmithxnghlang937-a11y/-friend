@@ -1,0 +1,91 @@
+body {
+  margin:0;
+  height:100vh;
+  font-family:sans-serif;
+  background:linear-gradient(135deg,#0dd5e4,#fad0c4);
+  overflow:hidden;
+}
+
+.hidden { display:none; }
+
+.lock {
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+.lock input {
+  padding:10px;
+  font-size:18px;
+  border-radius:10px;
+  border:none;
+}
+
+.lock button {
+  margin-top:10px;
+  padding:10px 20px;
+  border:none;
+  border-radius:20px;
+  background:#ff5e78;
+  color:white;
+}
+
+.card {
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  width:320px;
+  text-align:center;
+  margin:auto;
+  margin-top:50px;
+  box-shadow:0 20px 40px rgba(0,0,0,.3);
+  animation:pop 1s;
+}
+
+.friend-img {
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  border:4px solid rgb(212, 17, 180);
+  object-fit:cover;
+}
+
+@keyframes pop {
+  from {transform:scale(0);}
+  to {transform:scale(1);}
+}
+
+/* ลูกโป่ง */
+.balloons span {
+  position:absolute;
+  bottom:-50px;
+  font-size:40px;
+  animation:float 8s infinite;
+}
+.balloons span:nth-child(1){left:10%}
+.balloons span:nth-child(2){left:30%;animation-delay:2s}
+.balloons span:nth-child(3){left:60%;animation-delay:4s}
+.balloons span:nth-child(4){left:80%;animation-delay:1s}
+
+@keyframes float {
+  to {transform:translateY(-120vh); opacity:0;}
+}
+
+/* หัวใจ */
+.heart {
+  position:absolute;
+  font-size:20px;
+  animation:fly 3s linear;
+}
+
+@keyframes fly {
+  from {bottom:0; opacity:1;}
+  to {bottom:100vh; opacity:0;}
+}
+
+.qr {
+  text-align:center;
+  margin-top:20px;
+}
